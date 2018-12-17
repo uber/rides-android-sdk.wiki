@@ -1,1 +1,1 @@
-Test Page
+Welcome to the rides-android-sdk wiki!
